@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title }}</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: radial-gradient(circle at top left, #FFE29F, #FF6FD8, #3813C2);
+            font-family: 'Poppins', system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            color: white;
+            overflow-x: hidden;
+        }
+
+        header {
+            text-align: center;
+            padding: 80px 20px 40px;
+        }
+
+        h1 {
+            font-size: 3.4rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-shadow: 0px 0px 22px rgba(0,0,0,0.4);
+        }
+
+        h2 {
+            font-size: 1.2rem;
+            font-weight: 300;
+            max-width: 720px;
+            margin: 18px auto 0;
+            color: rgba(255,255,255,0.9);
+        }
+
+        .tagline {
+            margin-top: 10px;
+            font-size: 0.95rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            opacity: 0.9;
+        }
+
+        .btn-row {
+            margin-top: 40px;
+        }
+
+        .btn-start {
+            display: inline-block;
+            margin: 10px 10px 0;
+            padding: 16px 34px;
+            background: #00FFC6;
+            color: #000;
+            font-size: 1.05rem;
+            font-weight: 700;
+            border-radius: 50px;
+            box-shadow: 0px 0px 25px rgba(0, 0, 0, 0.4);
+            text-decoration: none;
+            transition: 0.25s ease;
+        }
+
+        .btn-start.secondary {
+            background: rgba(0,0,0,0.2);
+            color: #fff;
+            box-shadow: none;
+            border: 1px solid rgba(255,255,255,0.4);
+        }
+
+        .btn-start:hover {
+            transform: scale(1.07);
+            background: #fff;
+        }
+
+        .btn-start.secondary:hover {
+            background: rgba(0,0,0,0.45);
+            color: #fff;
+        }
+
+        .pill-row {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-top: 32px;
+            font-size: 0.85rem;
+        }
+
+        .pill {
+            padding: 6px 14px;
+            border-radius: 999px;
+            background: rgba(0,0,0,0.3);
+            border: 1px solid rgba(255,255,255,0.28);
+        }
+
+        .section-lower {
+            margin-top: 40px;
+            padding: 0 20px 50px;
+            text-align: center;
+            font-size: 0.95rem;
+            color: rgba(255,255,255,0.92);
+        }
+
+        .tracks-grid {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-top: 18px;
+        }
+
+        .track-card {
+            background: rgba(0,0,0,0.28);
+            border-radius: 18px;
+            padding: 14px 16px;
+            max-width: 220px;
+            text-align: left;
+            font-size: 0.9rem;
+            box-shadow: 0px 0px 18px rgba(0,0,0,0.35);
+        }
+
+        .track-title {
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+
+        .floating-climber {
+            position: absolute;
+            bottom: -30px;
+            right: 40px;
+            width: 260px;
+            animation: climb 4s infinite ease-in-out;
+            filter: drop-shadow(0px 0px 14px #000);
+        }
+
+        @keyframes climb {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-24px); }
+            100% { transform: translateY(0px); }
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.4rem;
+            }
+            .floating-climber {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="tagline">Interactive growth tracker · Not just code, but how you climb</div>
+        <h1>CodeClimb 🧗🏽‍♀️🔥</h1>
+        <h2>
+            Growth isn’t linear. CodeClimb turns your journey into a vivid ascent — 
+            mapping stamina, XP, and choices across moments where you could shut down… or level up.
+        </h2>
+
+        <div class="btn-row">
+            <a href="/basecamp" class="btn-start">Ascend to Base Camp</a>
+            <a href="#" class="btn-start secondary">View Track Map (coming soon)</a>
+        </div>
+
+        <div class="pill-row">
+            <div class="pill">🎮 Game-inspired growth loops</div>
+            <div class="pill">🧠 Mindset, stamina, & XP</div>
+            <div class="pill">📊 Designed like a systems prototype</div>
+        </div>
+    </header>
+
+    <section class="section-lower">
+        <div>At Base Camp, you move through a 3-route track of real-world scenarios:</div>
+        <div class="tracks-grid">
+            <div class="track-card">
+                <div class="track-title">Route 1 · Stuck on the Wall</div>
+                Debugging, frustration, and deciding whether to shut down or reset with strategy.
+            </div>
+            <div class="track-card">
+                <div class="track-title">Route 2 · Too Many Routes</div>
+                Overwhelm, prioritization, and choosing impact over chaos.
+            </div>
+            <div class="track-card">
+                <div class="track-title">Route 3 · Imposter Ridge</div>
+                Being the learner in the room, asking questions, and choosing curiosity over shrinking.
+            </div>
+        </div>
+    </section>
+
+    <!-- Optional illustration, won’t break anything if the file doesn’t exist -->
+    <img src="/static/img/climber.png" class="floating-climber" alt="climber illustration">
+</body>
+</html>
